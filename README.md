@@ -41,7 +41,7 @@
 - ⌘ **Cycle ⌘ maintenu** (option, désactivée par défaut) : maintiens ⌘V un instant, un panneau s'ouvre, V parcourt l'historique, relâche ⌘ pour coller. Un ⌘V rapide reste un collage normal.
 - 🖱️ **Menu sous la souris** : <kbd>⌥</kbd> + clic droit dans n'importe quelle application, ou <kbd>⌥</kbd><kbd>⌘</kbd><kbd>V</kbd> au clavier. Le texte choisi est collé directement.
 - 🔎 **Recherche, glisser-déposer, déplacement entre dossiers** dans une interface entièrement en français.
-- 🧩 **Extension AlyNotch** : si AlyNotch (0.8.0 ou plus) est lancé, Copiste apparaît dans le notch en deux colonnes : vos pré-copies rangées par dossier à gauche, l'historique du presse-papier à droite ; un clic copie. Facultatif, désactivable dans Réglages › Général.
+- 🧩 **Extension AlyNotch** : si AlyNotch (0.8.0 ou plus) est lancé, Copiste apparaît dans le notch en deux colonnes : vos pré-copies rangées par dossier à gauche, l'historique du presse-papier à droite (épinglés en tête) ; un clic copie, un clic droit épingle ou retire. Avec AlyNotch 0.11.0 ou plus, chaque colonne défile seule et « Gérer » / « Vider » restent en haut. Facultatif, désactivable dans Réglages › Général.
 - 🖼️ **Images** : les 10 dernières images copiées (captures d'écran comprises) sont gardées en vignettes dans le sous-menu « Images » et se collent d'un clic.
 - 🔐 **Historique conservé, chiffré (option)** : Réglages › Général › « Conserver l'historique entre deux lancements ». Fichier chiffré en AES-256, clé dans votre Trousseau ; désactivé par défaut.
 - 🔒 **Respect de la vie privée** : rien ne quitte votre Mac. L'historique reste en mémoire et les mots de passe des gestionnaires (1Password, Bitwarden…) sont ignorés.

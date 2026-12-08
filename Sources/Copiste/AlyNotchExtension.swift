@@ -14,19 +14,32 @@ public final class AlyNotchExtension: @unchecked Sendable {
         public var prominent: Bool?
         public var detail: String?
         public var columns: [Column]?
+        public var menu: [MenuEntry]?
+
+        /// Entrée du menu au clic droit d'une ligne (AlyNotch 0.10.0 ou plus).
+        public struct MenuEntry: Encodable, Sendable {
+            public var id: String
+            public var title: String
+            public init(id: String, title: String) { self.id = id; self.title = title }
+        }
 
         /// Une colonne d'un élément « columns ».
         public struct Column: Encodable, Sendable {
             public var title: String?
             public var items: [Item]
-            public init(title: String? = nil, items: [Item]) { self.title = title; self.items = items }
+            /// Boutons de l'en-tête, à droite du titre (icône seule, titre en infobulle ; AlyNotch 0.11.0 ou plus).
+            public var buttons: [Item]?
+            public init(title: String? = nil, items: [Item], buttons: [Item]? = nil) {
+                self.title = title; self.items = items; self.buttons = buttons
+            }
         }
 
         public static func text(id: String, title: String? = nil, subtitle: String? = nil, symbol: String? = nil) -> Item {
             Item(id: id, type: "text", title: title, subtitle: subtitle, symbol: symbol)
         }
-        public static func row(id: String, title: String, subtitle: String? = nil, symbol: String? = nil, detail: String? = nil) -> Item {
-            Item(id: id, type: "row", title: title, subtitle: subtitle, symbol: symbol, detail: detail)
+        public static func row(id: String, title: String, subtitle: String? = nil, symbol: String? = nil, detail: String? = nil,
+                               menu: [MenuEntry]? = nil) -> Item {
+            Item(id: id, type: "row", title: title, subtitle: subtitle, symbol: symbol, detail: detail, menu: menu)
         }
         public static func button(id: String, title: String, symbol: String? = nil, prominent: Bool = false) -> Item {
             Item(id: id, type: "button", title: title, symbol: symbol, prominent: prominent)
